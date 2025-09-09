@@ -1,0 +1,286 @@
+2025-07-06 11:01:05,289 - INFO - Starting Persian ASR with Whisper Pre-trained Model
+2025-07-06 11:01:05,289 - INFO - Using device: cuda
+2025-07-06 11:01:05,305 - INFO - GPU: NVIDIA GeForce RTX 4060 Ti
+2025-07-06 11:01:05,305 - INFO - GPU Memory: 15.6 GB
+2025-07-06 11:01:05,397 - INFO - GPU Memory - Allocated: 0.0GB, Reserved: 0.0GB, Total: 15.6GB
+2025-07-06 11:01:05,398 - INFO - Processing configuration changed, reprocessing data...
+2025-07-06 11:01:05,398 - INFO - Processing dataset...
+2025-07-06 11:01:05,445 - INFO - Loaded 16388 utterances from ../multi-speaker-tts-dataset/train
+2025-07-06 11:01:05,449 - INFO - Loaded 855 utterances from ../multi-speaker-tts-dataset/test
+2025-07-06 11:01:05,453 - INFO - Data split - Train: 14749, Val: 1639, Test: 855
+2025-07-06 11:01:05,453 - INFO - Audio duration limits: 0.5s - 20.0s
+2025-07-06 11:01:37,399 - INFO - Starting Persian ASR with Whisper Pre-trained Model
+2025-07-06 11:01:37,399 - INFO - Using device: cuda
+2025-07-06 11:01:37,400 - INFO - GPU: NVIDIA GeForce RTX 4060 Ti
+2025-07-06 11:01:37,400 - INFO - GPU Memory: 15.6 GB
+2025-07-06 11:01:37,401 - INFO - GPU Memory - Allocated: 0.0GB, Reserved: 0.0GB, Total: 15.6GB
+2025-07-06 11:01:37,401 - INFO - Processing configuration changed, reprocessing data...
+2025-07-06 11:01:37,402 - INFO - Processing dataset...
+2025-07-06 11:01:37,448 - INFO - Loaded 16388 utterances from ../multi-speaker-tts-dataset/train
+2025-07-06 11:01:37,451 - INFO - Loaded 855 utterances from ../multi-speaker-tts-dataset/test
+2025-07-06 11:01:37,454 - INFO - Data split - Train: 14749, Val: 1639, Test: 855
+2025-07-06 11:01:37,455 - INFO - Audio duration limits: 0.5s - 20.0s
+2025-07-06 11:02:06,723 - INFO - Starting Persian ASR with Whisper Pre-trained Model
+2025-07-06 11:02:06,723 - INFO - Using device: cuda
+2025-07-06 11:02:06,724 - INFO - GPU: NVIDIA GeForce RTX 4060 Ti
+2025-07-06 11:02:06,724 - INFO - GPU Memory: 15.6 GB
+2025-07-06 11:02:06,725 - INFO - GPU Memory - Allocated: 0.0GB, Reserved: 0.0GB, Total: 15.6GB
+2025-07-06 11:02:06,725 - INFO - Processing configuration changed, reprocessing data...
+2025-07-06 11:02:06,725 - INFO - Processing dataset...
+2025-07-06 11:02:06,990 - INFO - Loaded 16388 utterances from ../multi-speaker-tts-dataset/train
+2025-07-06 11:02:06,993 - INFO - Loaded 855 utterances from ../multi-speaker-tts-dataset/test
+2025-07-06 11:02:06,996 - INFO - Data split - Train: 14749, Val: 1639, Test: 855
+2025-07-06 11:02:06,996 - INFO - Audio duration limits: 0.5s - 20.0s
+2025-07-06 11:02:50,065 - INFO - train duration stats - Mean: 9.59s, Std: 10.65s, Max: 195.86s
+2025-07-06 11:02:50,066 - INFO - train: 13332 samples, 1417 filtered
+2025-07-06 11:02:54,986 - INFO - validation duration stats - Mean: 9.67s, Std: 10.86s, Max: 140.62s
+2025-07-06 11:02:54,986 - INFO - validation: 1489 samples, 150 filtered
+2025-07-06 11:02:57,219 - INFO - test duration stats - Mean: 10.14s, Std: 13.72s, Max: 157.73s
+2025-07-06 11:02:57,219 - INFO - test: 749 samples, 106 filtered
+2025-07-06 11:02:57,220 - INFO - Saved processing stats to /home/mjn/Projects/asr-hw-03/asr_pretrained_experiments/processed_audio/processing_stats.json
+2025-07-06 11:02:57,220 - INFO - 
+==================================================
+2025-07-06 11:02:57,220 - INFO - Training WHISPER_SMALL
+2025-07-06 11:02:57,220 - INFO - ==================================================
+2025-07-06 11:03:03,960 - INFO - Dataset initialized with 13332 valid samples (Phase 2 mode: False)
+2025-07-06 11:03:03,967 - INFO - Dataset initialized with 1489 valid samples (Phase 2 mode: False)
+2025-07-06 11:03:03,971 - INFO - Dataset initialized with 749 valid samples (Phase 2 mode: False)
+2025-07-06 11:03:03,971 - INFO - Dataset sizes - Train: 13332, Val: 1489, Test: 749
+2025-07-06 11:03:03,972 - INFO - Found existing Phase 1 model, loading...
+2025-07-06 11:03:05,666 - INFO - Loaded Phase 1 model with WER: 15.37%
+2025-07-06 11:03:05,667 - INFO - Found existing Phase 2 model, loading...
+2025-07-06 11:03:07,907 - INFO - Loaded Phase 2 model with WER: 12.47%
+2025-07-06 11:03:07,907 - INFO - Final evaluation for whisper_small - Both Phases
+2025-07-06 11:03:07,971 - INFO - Dataset initialized with 13332 valid samples (Phase 2 mode: False)
+2025-07-06 11:03:07,978 - INFO - Dataset initialized with 1489 valid samples (Phase 2 mode: False)
+2025-07-06 11:03:07,982 - INFO - Dataset initialized with 749 valid samples (Phase 2 mode: False)
+2025-07-06 11:03:07,982 - INFO - ============================================================
+2025-07-06 11:03:07,983 - INFO - EVALUATING PHASE 1 MODEL
+2025-07-06 11:03:07,983 - INFO - ============================================================
+2025-07-06 11:03:09,639 - INFO - Loaded Phase 1 model (Training WER: 15.37%)
+2025-07-06 11:03:09,639 - INFO - Phase 1 - Validation Evaluation:
+2025-07-06 11:03:09,912 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:09,914 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:10,045 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:10,052 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:10,200 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:10,208 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:10,359 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:10,366 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:10,509 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:10,515 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:10,669 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:10,670 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:10,809 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:10,818 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:10,966 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:10,986 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:11,121 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:11,141 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:11,285 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:11,305 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:11,440 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:11,459 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:11,594 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:11,620 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:11,770 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:11,808 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:11,924 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:11,960 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:12,074 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:12,121 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:12,227 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:12,275 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:12,380 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:12,424 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:12,536 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:12,577 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:12,684 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:12,729 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:12,836 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:12,880 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:12,988 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:13,036 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:13,144 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:13,203 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:13,296 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:13,354 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:13,452 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:13,514 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:13,602 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:13,664 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:13,752 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:13,816 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:13,900 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:13,966 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:14,051 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:14,121 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:14,202 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:14,275 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:14,353 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:14,433 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:14,505 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:14,582 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:14,658 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:14,740 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:14,816 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:14,894 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:14,971 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:15,050 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:15,115 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:15,201 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:15,263 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:15,357 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:15,418 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:15,509 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:15,574 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:15,660 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:03:15,719 - ERROR - Error in evaluation batch: WhisperTokenizer has no attribute lang_to_id
+2025-07-06 11:07:14,098 - INFO - Starting Persian ASR with Whisper Pre-trained Model
+2025-07-06 11:07:14,099 - INFO - Using device: cuda
+2025-07-06 11:07:14,099 - INFO - GPU: NVIDIA GeForce RTX 4060 Ti
+2025-07-06 11:07:14,099 - INFO - GPU Memory: 15.6 GB
+2025-07-06 11:07:14,100 - INFO - GPU Memory - Allocated: 3.0GB, Reserved: 6.2GB, Total: 15.6GB
+2025-07-06 11:07:14,336 - INFO - Found existing processed data with matching configuration
+2025-07-06 11:07:14,336 - INFO - Loading existing processed data...
+2025-07-06 11:07:14,415 - INFO - Loaded 13332 processed train samples from metadata
+2025-07-06 11:07:14,426 - INFO - Loaded 1489 processed validation samples from metadata
+2025-07-06 11:07:14,431 - INFO - Loaded 749 processed test samples from metadata
+2025-07-06 11:07:14,431 - INFO - 
+==================================================
+2025-07-06 11:07:14,432 - INFO - Training WHISPER_SMALL
+2025-07-06 11:07:14,432 - INFO - ==================================================
+2025-07-06 11:07:20,555 - INFO - Dataset initialized with 13332 valid samples (Phase 2 mode: False)
+2025-07-06 11:07:20,563 - INFO - Dataset initialized with 1489 valid samples (Phase 2 mode: False)
+2025-07-06 11:07:20,570 - INFO - Dataset initialized with 749 valid samples (Phase 2 mode: False)
+2025-07-06 11:07:20,571 - INFO - Dataset sizes - Train: 13332, Val: 1489, Test: 749
+2025-07-06 11:07:20,571 - INFO - Found existing Phase 1 model, loading...
+2025-07-06 11:07:21,271 - INFO - Loaded Phase 1 model with WER: 15.37%
+2025-07-06 11:07:21,272 - INFO - Found existing Phase 2 model, loading...
+2025-07-06 11:07:23,556 - INFO - Loaded Phase 2 model with WER: 12.47%
+2025-07-06 11:07:23,556 - INFO - Final evaluation for whisper_small - Both Phases
+2025-07-06 11:07:23,620 - INFO - Dataset initialized with 13332 valid samples (Phase 2 mode: False)
+2025-07-06 11:07:23,628 - INFO - Dataset initialized with 1489 valid samples (Phase 2 mode: False)
+2025-07-06 11:07:23,632 - INFO - Dataset initialized with 749 valid samples (Phase 2 mode: False)
+2025-07-06 11:07:23,633 - INFO - ============================================================
+2025-07-06 11:07:23,633 - INFO - EVALUATING PHASE 1 MODEL
+2025-07-06 11:07:23,633 - INFO - ============================================================
+2025-07-06 11:07:25,296 - INFO - Loaded Phase 1 model (Training WER: 15.37%)
+2025-07-06 11:07:25,296 - INFO - Phase 1 - Validation Evaluation:
+2025-07-06 11:17:53,651 - INFO - Evaluation completed - WER: 15.37%, Samples: 1489
+2025-07-06 11:25:05,624 - INFO - Starting Persian ASR with Whisper Pre-trained Model
+2025-07-06 11:25:05,624 - INFO - Using device: cuda
+2025-07-06 11:25:05,641 - INFO - GPU: NVIDIA GeForce RTX 4060 Ti
+2025-07-06 11:25:05,641 - INFO - GPU Memory: 15.6 GB
+2025-07-06 11:25:05,722 - INFO - GPU Memory - Allocated: 0.0GB, Reserved: 0.0GB, Total: 15.6GB
+2025-07-06 11:25:05,724 - INFO - Processing configuration changed, reprocessing data...
+2025-07-06 11:25:05,725 - INFO - Processing dataset...
+2025-07-06 11:25:05,770 - INFO - Loaded 16388 utterances from ../multi-speaker-tts-dataset/train
+2025-07-06 11:25:05,774 - INFO - Loaded 855 utterances from ../multi-speaker-tts-dataset/test
+2025-07-06 11:25:05,779 - INFO - Data split - Train: 14749, Val: 1639, Test: 855
+2025-07-06 11:25:05,779 - INFO - Audio duration limits: 0.5s - 20.0s
+2025-07-06 11:25:47,858 - INFO - train duration stats - Mean: 9.59s, Std: 10.65s, Max: 195.86s
+2025-07-06 11:25:47,859 - INFO - train: 13332 samples, 1417 filtered
+2025-07-06 11:25:52,522 - INFO - validation duration stats - Mean: 9.67s, Std: 10.86s, Max: 140.62s
+2025-07-06 11:25:52,522 - INFO - validation: 1489 samples, 150 filtered
+2025-07-06 11:25:54,661 - INFO - test duration stats - Mean: 10.14s, Std: 13.72s, Max: 157.73s
+2025-07-06 11:25:54,661 - INFO - test: 749 samples, 106 filtered
+2025-07-06 11:25:54,661 - INFO - Saved processing stats to /home/mjn/Projects/asr-hw-03/asr_pretrained_experiments/processed_audio/processing_stats.json
+2025-07-06 11:25:54,662 - INFO - 
+==================================================
+2025-07-06 11:25:54,662 - INFO - Training WHISPER_SMALL
+2025-07-06 11:25:54,662 - INFO - ==================================================
+2025-07-06 11:26:00,796 - INFO - Dataset initialized with 13332 valid samples (Phase 2 mode: False)
+2025-07-06 11:26:00,804 - INFO - Dataset initialized with 1489 valid samples (Phase 2 mode: False)
+2025-07-06 11:26:00,808 - INFO - Dataset initialized with 749 valid samples (Phase 2 mode: False)
+2025-07-06 11:26:00,808 - INFO - Dataset sizes - Train: 13332, Val: 1489, Test: 749
+2025-07-06 11:26:00,809 - INFO - Found existing Phase 1 model, loading...
+2025-07-06 11:26:02,472 - INFO - Loaded Phase 1 model with WER: 15.37%
+2025-07-06 11:26:02,473 - INFO - Found existing Phase 2 model, loading...
+2025-07-06 11:26:04,679 - INFO - Loaded Phase 2 model with WER: 12.47%
+2025-07-06 11:26:04,679 - INFO - Final evaluation for whisper_small - Both Phases
+2025-07-06 11:26:04,744 - INFO - Dataset initialized with 13332 valid samples (Phase 2 mode: False)
+2025-07-06 11:26:04,751 - INFO - Dataset initialized with 1489 valid samples (Phase 2 mode: False)
+2025-07-06 11:26:04,755 - INFO - Dataset initialized with 749 valid samples (Phase 2 mode: False)
+2025-07-06 11:26:04,755 - INFO - ============================================================
+2025-07-06 11:26:04,756 - INFO - EVALUATING PHASE 1 MODEL
+2025-07-06 11:26:04,756 - INFO - ============================================================
+2025-07-06 11:26:06,355 - INFO - Loaded Phase 1 model (Training WER: 15.37%)
+2025-07-06 11:26:06,355 - INFO - Phase 1 - Validation Evaluation:
+2025-07-06 11:36:02,092 - INFO - Evaluation completed - WER: 15.37%, Samples: 1489
+2025-07-06 11:56:23,036 - INFO - Evaluation completed - WER: 32.37%, Samples: 1489
+2025-07-06 12:01:16,055 - INFO - Starting Persian ASR with Whisper Pre-trained Model
+2025-07-06 12:01:16,056 - INFO - Using device: cuda
+2025-07-06 12:01:16,056 - INFO - GPU: NVIDIA GeForce RTX 4060 Ti
+2025-07-06 12:01:16,057 - INFO - GPU Memory: 15.6 GB
+2025-07-06 12:01:16,058 - INFO - GPU Memory - Allocated: 3.0GB, Reserved: 3.7GB, Total: 15.6GB
+2025-07-06 12:01:16,084 - INFO - Found existing processed data with matching configuration
+2025-07-06 12:01:16,084 - INFO - Loading existing processed data...
+2025-07-06 12:01:16,167 - INFO - Loaded 13332 processed train samples from metadata
+2025-07-06 12:01:16,177 - INFO - Loaded 1489 processed validation samples from metadata
+2025-07-06 12:01:16,182 - INFO - Loaded 749 processed test samples from metadata
+2025-07-06 12:01:16,182 - INFO - 
+==================================================
+2025-07-06 12:01:16,183 - INFO - Training WHISPER_SMALL
+2025-07-06 12:01:16,183 - INFO - ==================================================
+2025-07-06 12:01:22,420 - INFO - Dataset initialized with 13332 valid samples (Phase 2 mode: False)
+2025-07-06 12:01:22,427 - INFO - Dataset initialized with 1489 valid samples (Phase 2 mode: False)
+2025-07-06 12:01:22,431 - INFO - Dataset initialized with 749 valid samples (Phase 2 mode: False)
+2025-07-06 12:01:22,431 - INFO - Dataset sizes - Train: 13332, Val: 1489, Test: 749
+2025-07-06 12:01:22,432 - INFO - Found existing Phase 1 model, loading...
+2025-07-06 12:01:24,098 - INFO - Loaded Phase 1 model with WER: 15.37%
+2025-07-06 12:01:24,099 - INFO - Found existing Phase 2 model, loading...
+2025-07-06 12:01:26,320 - INFO - Loaded Phase 2 model with WER: 12.47%
+2025-07-06 12:01:26,320 - INFO - Final evaluation for whisper_small - Both Phases
+2025-07-06 12:01:26,384 - INFO - Dataset initialized with 13332 valid samples (Phase 2 mode: False)
+2025-07-06 12:01:26,392 - INFO - Dataset initialized with 1489 valid samples (Phase 2 mode: False)
+2025-07-06 12:01:26,395 - INFO - Dataset initialized with 749 valid samples (Phase 2 mode: False)
+2025-07-06 12:01:26,396 - INFO - ============================================================
+2025-07-06 12:01:26,396 - INFO - EVALUATING PHASE 1 MODEL
+2025-07-06 12:01:26,397 - INFO - ============================================================
+2025-07-06 12:01:28,028 - INFO - Loaded Phase 1 model (Training WER: 15.37%)
+2025-07-06 12:01:28,028 - INFO - Phase 1 - Validation Evaluation:
+2025-07-06 12:11:34,249 - INFO - Evaluation completed - WER: 15.37%, Samples: 1489
+2025-07-06 12:33:15,085 - INFO - Evaluation completed - WER: 31.99%, Samples: 1489
+2025-07-06 13:02:20,493 - INFO - Evaluation completed - WER: 32.12%, Samples: 1489
+2025-07-06 13:02:20,493 - INFO - Phase 1 - Test Evaluation:
+2025-07-06 13:06:10,087 - INFO - Evaluation completed - WER: 18.66%, Samples: 749
+2025-07-06 13:15:24,407 - INFO - Evaluation completed - WER: 31.77%, Samples: 749
+2025-07-06 13:28:41,251 - INFO - Evaluation completed - WER: 32.06%, Samples: 749
+2025-07-06 13:28:41,251 - INFO - Phase 1 Results:
+2025-07-06 13:28:41,251 - INFO -   Validation Greedy WER: 15.37%
+2025-07-06 13:28:41,252 - INFO -   Test Greedy WER: 18.66%
+2025-07-06 13:28:41,252 - INFO -   Test beam_3 WER: 31.77%
+2025-07-06 13:28:41,252 - INFO -   Test beam_5 WER: 32.06%
+2025-07-06 13:28:41,412 - INFO - ============================================================
+2025-07-06 13:28:41,413 - INFO - EVALUATING PHASE 2 MODEL
+2025-07-06 13:28:41,413 - INFO - ============================================================
+2025-07-06 13:28:43,608 - INFO - Loaded Phase 2 model (Training WER: 12.47%)
+2025-07-06 13:28:43,608 - INFO - Phase 2 - Validation Evaluation:
+2025-07-06 13:38:23,226 - INFO - Evaluation completed - WER: 12.42%, Samples: 1489
+2025-07-06 14:00:30,130 - INFO - Evaluation completed - WER: 29.36%, Samples: 1489
+2025-07-06 14:29:41,425 - INFO - Evaluation completed - WER: 29.77%, Samples: 1489
+2025-07-06 14:29:41,425 - INFO - Phase 2 - Test Evaluation:
+2025-07-06 14:33:32,472 - INFO - Evaluation completed - WER: 15.81%, Samples: 749
+2025-07-06 14:42:52,688 - INFO - Evaluation completed - WER: 29.23%, Samples: 749
+2025-07-06 14:56:18,911 - INFO - Evaluation completed - WER: 29.87%, Samples: 749
+2025-07-06 14:56:18,912 - INFO - Phase 2 Results:
+2025-07-06 14:56:18,913 - INFO -   Validation Greedy WER: 12.42%
+2025-07-06 14:56:18,913 - INFO -   Test Greedy WER: 15.81%
+2025-07-06 14:56:18,913 - INFO -   Test beam_3 WER: 29.23%
+2025-07-06 14:56:18,913 - INFO -   Test beam_5 WER: 29.87%
+2025-07-06 14:56:19,076 - INFO - ============================================================
+2025-07-06 14:56:19,076 - INFO - PHASE COMPARISON SUMMARY
+2025-07-06 14:56:19,076 - INFO - ============================================================
+2025-07-06 14:56:19,077 - INFO - Phase 1 Best Test WER: 18.66%
+2025-07-06 14:56:19,077 - INFO - Phase 2 Best Test WER: 15.81%
+2025-07-06 14:56:19,077 - INFO - Improvement from Phase 1 to Phase 2: 2.85% points
+2025-07-06 14:56:19,078 - INFO - ✓ Phase 2 (fine-tuning) improved performance
+2025-07-06 14:56:20,160 - INFO - Training curves saved to /home/mjn/Projects/asr-hw-03/asr_pretrained_experiments/results/whisper_small_training_curves.png
+2025-07-06 14:56:20,160 - INFO - Training history saved to /home/mjn/Projects/asr-hw-03/asr_pretrained_experiments/results/whisper_small_training_history.json
+2025-07-06 14:56:20,161 - INFO - Sample predictions saved to /home/mjn/Projects/asr-hw-03/asr_pretrained_experiments/results/whisper_small_phase1_validation_samples.txt
+2025-07-06 14:56:20,162 - INFO - Sample predictions saved to /home/mjn/Projects/asr-hw-03/asr_pretrained_experiments/results/whisper_small_phase1_test_samples.txt
+2025-07-06 14:56:20,162 - INFO - Evaluation results saved to /home/mjn/Projects/asr-hw-03/asr_pretrained_experiments/results/whisper_small_phase1_evaluation_results.json
+2025-07-06 14:56:20,163 - INFO - Sample predictions saved to /home/mjn/Projects/asr-hw-03/asr_pretrained_experiments/results/whisper_small_phase2_validation_samples.txt
+2025-07-06 14:56:20,163 - INFO - Sample predictions saved to /home/mjn/Projects/asr-hw-03/asr_pretrained_experiments/results/whisper_small_phase2_test_samples.txt
+2025-07-06 14:56:20,163 - INFO - Evaluation results saved to /home/mjn/Projects/asr-hw-03/asr_pretrained_experiments/results/whisper_small_phase2_evaluation_results.json
